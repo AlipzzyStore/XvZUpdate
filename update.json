@@ -3,6 +3,6 @@
   "latestVersionCode": 2,
   "minimumVersionCode": 2,
   "forceUpdate": true,
-  "downloadUrl": "https://raw.githubusercontent.com/AlipzzyStore/XvZUpdate/main/XiverzPhantom.apk",
-  "changelog": "• Fixed Bug Apps, Add Function Bug WhatsApp New, Add System Force Update"
+  "downloadUrl": "https://github.com/AlipzzyStore/XvZUpdate/releases/download/v1.8.0/XiverzPhantom.apk",
+  "changelog": "• Fixed Bug Apps\n• Add Function Bug WhatsApp New\n• Add System Force Update"
 }
